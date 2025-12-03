@@ -1,0 +1,35 @@
+# ==============================
+# DomFetcher Requirements
+# ==============================
+
+# Core dependencies (required for basic functionality)
+requests                 # HTTP client for blocking API calls
+python-dotenv            # Environment variable management from .env files
+dnspython                # DNS resolution and queries (provides dns.resolver)
+colorama                 # Cross-platform colored terminal text
+
+# Optional dependencies (enhance functionality when installed)
+python-whois             # WHOIS domain registration lookups
+aiohttp                  # Async HTTP client for faster API calls
+
+# ==============================
+# Installation Instructions
+# ==============================
+
+# Basic installation (core features only):
+# pip install requests python-dotenv dnspython colorama
+
+# Full installation (all features):
+# pip install requests python-dotenv dnspython colorama python-whois aiohttp
+
+# Or install from this file:
+# pip install -r requirements.txt
+# (or: python -m pip install -r requirements.txt)
+
+# ==============================
+# Notes
+# ==============================
+# - Python 3.8+ recommended for asyncio support
+# - Optional packages enable additional features but are not required
+# - WHOIS lookups will be skipped gracefully if python-whois is not installed
+# - Async operations fall back to blocking calls if aiohttp is not available
