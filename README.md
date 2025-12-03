@@ -2,7 +2,7 @@
 
 ## 🚀 Overview
 
-DomFetcher is a comprehensive, asynchronous Domain Intelligence & Security Scanner (OSINT tool) that provides detailed reconnaissance on domains and IP addresses. Built with Python's asyncio for high performance, it gathers intelligence from multiple sources to build a complete attack surface profile.
+🔍 DomFetcher is an asynchronous OSINT tool for domain intelligence and security scanning. It collects data from WHOIS, DNS, IP geolocation (IPInfo), and Censys APIs. Features concurrent API calls, JSON/CSV exports, colorized CLI output, and robust error handling. Ideal for cybersecurity reconnaissance. 🛡️
 
 ### Key Features
 
